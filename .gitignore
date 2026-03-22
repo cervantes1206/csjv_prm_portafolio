@@ -1,0 +1,13 @@
+.env
+app/Config/config.php
+/vendor
+
+venv/
+__pycache__/
+*.pyc
+db.sqlite3
+.env
+.vscode/
+.DS_Store
+media/
+staticfiles/
